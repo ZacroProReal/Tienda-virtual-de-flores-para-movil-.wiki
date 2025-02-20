@@ -3,8 +3,7 @@
 | - | - | - |
 | Camilo Grimaldo | agrimaldob@ucentral.edu.co | Desarrollador |
 | David Alejando Santos | dsantosl1@ucentral.edu.co | Desarrollador |
-
-### Descripción del producto 
+### Enunciado del proyecto
 El Marketplace de Flores es una aplicación móvil que facilita la compra y venta de flores. Los usuarios pueden registrarse, autenticarse y gestionar sus perfiles, además de agregar productos al carrito, modificar cantidades y transferir artículos. Los administradores gestionan el catálogo, controlando el estado de los productos.
 
 
