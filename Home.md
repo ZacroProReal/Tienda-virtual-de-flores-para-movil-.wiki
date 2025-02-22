@@ -20,3 +20,7 @@ Este repositorio contiene el proyecto de una aplicación móvil para la venta de
 
 ## Marco Conceptual
 [Ver Marco Conceptual](marco_conceptual.md)
+
+/docs
+  /enunciado.md
+  /marco_conceptual.md
