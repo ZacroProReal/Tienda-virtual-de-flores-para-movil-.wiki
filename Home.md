@@ -11,3 +11,5 @@ Es una aplicación móvil para ventas digitales de detalles florales que facilit
 -------------------------------------
 
 ### 1.Marco conceptual
+
+koefkeokfekfoefksoefoekfeofkoekfeokf
