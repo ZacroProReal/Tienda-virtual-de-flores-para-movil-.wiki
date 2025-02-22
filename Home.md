@@ -11,5 +11,12 @@ Es una aplicación móvil para ventas digitales de detalles florales que facilit
 -------------------------------------
 
 ### 1.Marco conceptual
+# Proyecto de Aplicación Móvil para Venta de Detalles Florales
 
-koefkeokfekfoefksoefoekfeofkoekfeokf
+Este repositorio contiene el proyecto de una aplicación móvil para la venta de detalles florales. Puedes revisar los detalles del proyecto y el marco conceptual a continuación.
+
+## Enunciado del Proyecto
+[Ver Enunciado del Proyecto](enunciado.md)
+
+## Marco Conceptual
+[Ver Marco Conceptual](marco_conceptual.md)
