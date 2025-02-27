@@ -4,6 +4,7 @@
 | - | - | - |
 | Camilo Grimaldo Beltran | agrimaldob@ucentral.edu.co | Desarrollador |
 | David Alejando Santos | dsantosl1@ucentral.edu.co | Desarrollador |
+| Vinni | vinni9@gmail.com | Asesor |
 
 ## 1.Enunciado del proyecto
 
