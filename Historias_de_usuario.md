@@ -1,4 +1,19 @@
 ## Historias de usuario
+### Historias usuario
 | Código | Nombre | Descripción | Responsable |
 | -| -| -| -|
-| HUUU1 | Registro usuario | Descripción | Responsable |
+| [HU-01](HU_01)  | Registro usuario | Como usuario nuevo, quiero registrarme en la app proporcionando mi información personal para poder acceder y realizar compras.| @Camilo |
+| [HU-02](HU_02)  | Autenticación de Usuario | Como usuario registrado, quiero iniciar sesión con mi correo y contraseña para acceder a mi cuenta y usar las funcionalidades.| @David |
+| [HU-03](HU_03)  |  Actualización de Perfil |Como usuario autenticado, quiero actualizar mi información personal para mantener mis datos actualizados en el sistema.| @Camilo |
+| [HU-04](HU_04)  |  Eliminación de Cuenta | Como usuario, quiero poder desactivar mi cuenta cuando ya no desee usar la app para proteger mis datos.| @David|
+| [HU-05](HU_05) | Agregar Producto al Carrito | Como usuario, quiero agregar productos al carrito para poder comprarlos luego.| @Camilo |
+| [HU-06](HU_06) | Modificar Cantidad en el Carrito | Como usuario, quiero modificar la cantidad de productos en mi carrito para ajustar mi pedido según lo que necesito.| @David|
+| [HU-07](HU_07) | Eliminar Producto del Carrito | Como usuario, quiero eliminar productos del carrito si ya no deseo comprarlos.| @Camilo |
+| [HU-08](HU_08) | Ver historial de Usuario | Como usuario, quiero ver mi historial de compras y transferencias para tener un registro de mis actividades.| @David |
+### Historias administrador
+| Código | Nombre | Descripción | Responsable |
+|-|-|-|-|
+| [HU-09](HU_09) | Agregar Producto al Catálogo | Como administrador, quiero poder agregar nuevos productos para ampliar la oferta disponible en la app. | @Camilo |
+| [HU-10](HU_10) | Actualizar Estado de Producto | Como administrador, quiero cambiar el estado de los productos para controlar qué artículos están disponibles o no disponibles para los usuarios. | @David |
+| [HU-11](HU_11) |  Ver Historial Administrativo | Como administrador, quiero ver un registro de todas las acciones realizadas en la app para monitorear y auditar los procesos | @Camilo |
+
