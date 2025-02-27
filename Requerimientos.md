@@ -1,5 +1,5 @@
 
-# Requerimientos
+# Requerimientos funcionales
 
 | Requerimiento | Descripción | Rol | Usuario funcional |
 | - | - | - | - |
