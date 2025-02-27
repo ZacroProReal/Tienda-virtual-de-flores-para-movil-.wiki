@@ -1,4 +1,4 @@
-------------------------------------
+
 
 | Integrantes | Correo | Rol |
 | - | - | - |
@@ -8,7 +8,6 @@
 
 Es una aplicación móvil para ventas digitales de detalles florales que facilita la compra y venta de flores. Los usuarios tendrán la opción  de registrarse, autenticarse y gestionar sus perfiles, además de agregar productos al carrito y modificar cantidades deseadas. Los administradores gestionaran el catálogo de sus productos, también mantendrán el control del estado de los productos.
 
-------------------------------------- 
 
 
 
