@@ -25,3 +25,10 @@
 |[RF-12](RF_12)| Los administradores pueden cambiar el estado de un producto a "Disponible" o "No disponible" seleccionándolo y actualizando su estado, lo que afecta su visibilidad para los usuarios.| @Camilo | Estudiante |
 |[RF-13](RF_13)| El sistema registra automáticamente todas las acciones administrativas realizadas, guardando detalles como compras realizadas, el historial de cada usuario, los productos más vendidos, las transacciones fallidas o exitosas, la fecha, la hora y el usuario responsable de cada acción.| @Camilo | Estudiante |
 |[RF-14](RF_14)| Se debe implementar un listado en la interfaz donde el administrador pueda ver de manera clara las compras realizadas, el historial de cada usuario, los productos más vendidos, las transacciones fallidas o exitosas, la fecha, la hora y el usuario responsable de cada acción.| @Camilo | Estudiante |
+
+## Requerimientos No funcionales
+
+| Requerimiento | Descripción | Rol | Usuario funcional |
+| - | - | - | - |
+|[RNF-01](RNF_01)| Debe ser accesible desde dispositivos móviles. | @Camilo | Estudiante |
+|[RNF-02](RNF_02)| El sistema debe garantizar que las contraseñas sean almacenadas de forma segura mediante técnicas de cifrado. Solo usuarios autenticados pueden acceder a sus datos personales. | @Camilo | Estudiante |
