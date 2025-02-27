@@ -12,6 +12,6 @@ Es una aplicación móvil para ventas digitales de detalles florales que facilit
 
 ------------------------------------- 
 
-## Requerimientos
+## Requerimientos[Requerimientos](docs/Requerimientos.md)
 
 
