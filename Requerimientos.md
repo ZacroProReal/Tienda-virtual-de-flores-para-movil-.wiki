@@ -20,7 +20,7 @@
 
 | Requerimiento | Descripción | Rol | Usuario funcional |
 | - | - | - | - |
-|[RF-11](RF_11)| Los administradores pueden agregar nuevos productos al catálogo completando un formulario con el nombre, descripción, precio, stock y estado del producto. El sistema valida la información antes de guardar el producto en la base de datos. | @Camilo | Estudiante |
+|[RF-11](RF_11)| Los administradores pueden agregar nuevos productos al catálogo completando un formulario con el nombre, descripción, precio, stock y estado del producto. El sistema valida la información antes de guardar el producto en la base de datos. | @Camilo | Paula |
 |[RF-12](RF_12)| Los administradores pueden cambiar el estado de un producto a "Disponible" o "No disponible" seleccionándolo y actualizando su estado, lo que afecta su visibilidad para los usuarios.| @Camilo | Paula|
 |[RF-13](RF_13)| El sistema registra automáticamente todas las acciones administrativas realizadas, guardando detalles como compras realizadas, el historial de cada usuario, los productos más vendidos, las transacciones fallidas o exitosas, la fecha, la hora y el usuario responsable de cada acción.| @Camilo | Paula|
 |[RF-14](RF_14)| Se debe implementar un listado en la interfaz donde el administrador pueda ver de manera clara las compras realizadas, el historial de cada usuario, los productos más vendidos, las transacciones fallidas o exitosas, la fecha, la hora y el usuario responsable de cada acción.| @Camilo | Paula|
