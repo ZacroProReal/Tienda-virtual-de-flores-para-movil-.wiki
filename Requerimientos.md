@@ -5,29 +5,29 @@
 
 | Requerimiento | Descripción | Rol | Usuario funcional |
 | - | - | - | - |
-| [RF-01](RF_01)| El sistema permite que cualquier persona interesada en usar la app se registre completando un formulario con su nombre completo, correo electrónico y contraseña. El sistema valida que el correo sea único y que la contraseña cumpla con los estándares de seguridad antes de crear la cuenta. | @Camilo | Estudiante |
-|[RF-02](RF_02)| Los usuarios registrados pueden autenticarse ingresando su correo electrónico y contraseña. El sistema verifica las credenciales y, si son correctas, para mantener la sesión activa | @Camilo | Estudiante |
-|[RF-03](RF_03)| Los usuarios autenticados pueden actualizar su información personal como nombre, dirección y teléfono. Si desean cambiar el correo o la contraseña, el sistema solicita una re autenticación. Una vez validados los datos, el sistema guarda los cambios en la base de datos |  @Camilo | Estudiante |
-|[RF-04](RF_04)| El propio usuario o un administrador pueden cambiar el estado de la cuenta a "inactivo". El usuario solicita la baja o el administrador la aplica, y el sistema actualiza el estado para impedir futuros accesos. |  @Camilo | Estudiante |
-|[RF-05](RF_05)| Los usuarios autenticados pueden agregar productos al carrito seleccionando el artículo deseado y especificando una cantidad (máximo 5). El sistema verifica el stock disponible antes de añadirlo al carrito. |  @Camilo | Estudiante |
-|[RF-06](RF_06)| Los usuarios pueden ajustar la cantidad de productos en su carrito, respetando el límite máximo de 5 unidades por producto y verificando que haya suficiente stock antes de actualizar. |  @Camilo | Estudiante |
-|[RF-07](RF_07)| Los usuarios autenticados pueden eliminar productos de su carrito seleccionando el artículo y eligiendo la opción de eliminar, tras lo cual el sistema lo retira del carrito. | @Camilo | Estudiante |
-|[RF-08](RF_08)| El usuario recibe un recibo de factura con los detalles de la transacción, incluyendo los productos adquiridos, cantidades, precios unitarios, total pagado e impuestos aplicables. El usuario recibe la factura en su correo electrónico y también puede acceder a ella desde su historial de compras en la aplicación. | @Camilo | Estudiante |
-|[RF-09](RF_09)| El sistema almacena el historial de compras y transferencias realizadas por el usuario. El historial debe incluir información clave sobre cada operación, como la fecha, productos adquiridos, montos, métodos de pago, estado de la transacción (exitosa, pendiente, fallida).| @Camilo | Estudiante |
-|[RF-10](RF_10)| El sistema debe permitir a los usuarios consultar su historial completo de compras y transferencias realizadas, proporcionando una vista detallada y organizada de sus transacciones realizadas. El historial debe incluir información clave sobre cada operación, como la fecha, productos adquiridos, montos, métodos de pago, estado de la transacción (exitosa, pendiente, fallida).| @Camilo | Estudiante |
+| [RF-01](RF_01)| El sistema permite que cualquier persona interesada en usar la app se registre completando un formulario con su nombre completo, correo electrónico y contraseña. El sistema valida que el correo sea único y que la contraseña cumpla con los estándares de seguridad antes de crear la cuenta. | @Camilo | Paula |
+|[RF-02](RF_02)| Los usuarios registrados pueden autenticarse ingresando su correo electrónico y contraseña. El sistema verifica las credenciales y, si son correctas, para mantener la sesión activa | @Camilo | Paula |
+|[RF-03](RF_03)| Los usuarios autenticados pueden actualizar su información personal como nombre, dirección y teléfono. Si desean cambiar el correo o la contraseña, el sistema solicita una re autenticación. Una vez validados los datos, el sistema guarda los cambios en la base de datos |  @Camilo | Paula |
+|[RF-04](RF_04)| El propio usuario o un administrador pueden cambiar el estado de la cuenta a "inactivo". El usuario solicita la baja o el administrador la aplica, y el sistema actualiza el estado para impedir futuros accesos. |  @Camilo | Paula|
+|[RF-05](RF_05)| Los usuarios autenticados pueden agregar productos al carrito seleccionando el artículo deseado y especificando una cantidad (máximo 5). El sistema verifica el stock disponible antes de añadirlo al carrito. |  @Camilo | Paula|
+|[RF-06](RF_06)| Los usuarios pueden ajustar la cantidad de productos en su carrito, respetando el límite máximo de 5 unidades por producto y verificando que haya suficiente stock antes de actualizar. |  @Camilo | Paula|
+|[RF-07](RF_07)| Los usuarios autenticados pueden eliminar productos de su carrito seleccionando el artículo y eligiendo la opción de eliminar, tras lo cual el sistema lo retira del carrito. | @Camilo | Paula|
+|[RF-08](RF_08)| El usuario recibe un recibo de factura con los detalles de la transacción, incluyendo los productos adquiridos, cantidades, precios unitarios, total pagado e impuestos aplicables. El usuario recibe la factura en su correo electrónico y también puede acceder a ella desde su historial de compras en la aplicación. | @Camilo | Paula|
+|[RF-09](RF_09)| El sistema almacena el historial de compras y transferencias realizadas por el usuario. El historial debe incluir información clave sobre cada operación, como la fecha, productos adquiridos, montos, métodos de pago, estado de la transacción (exitosa, pendiente, fallida).| @Camilo | Paula|
+|[RF-10](RF_10)| El sistema debe permitir a los usuarios consultar su historial completo de compras y transferencias realizadas, proporcionando una vista detallada y organizada de sus transacciones realizadas. El historial debe incluir información clave sobre cada operación, como la fecha, productos adquiridos, montos, métodos de pago, estado de la transacción (exitosa, pendiente, fallida).| @Camilo | Paula|
 
 * ### Funcionalidad del Administrador
 
 | Requerimiento | Descripción | Rol | Usuario funcional |
 | - | - | - | - |
 |[RF-11](RF_11)| Los administradores pueden agregar nuevos productos al catálogo completando un formulario con el nombre, descripción, precio, stock y estado del producto. El sistema valida la información antes de guardar el producto en la base de datos. | @Camilo | Estudiante |
-|[RF-12](RF_12)| Los administradores pueden cambiar el estado de un producto a "Disponible" o "No disponible" seleccionándolo y actualizando su estado, lo que afecta su visibilidad para los usuarios.| @Camilo | Estudiante |
-|[RF-13](RF_13)| El sistema registra automáticamente todas las acciones administrativas realizadas, guardando detalles como compras realizadas, el historial de cada usuario, los productos más vendidos, las transacciones fallidas o exitosas, la fecha, la hora y el usuario responsable de cada acción.| @Camilo | Estudiante |
-|[RF-14](RF_14)| Se debe implementar un listado en la interfaz donde el administrador pueda ver de manera clara las compras realizadas, el historial de cada usuario, los productos más vendidos, las transacciones fallidas o exitosas, la fecha, la hora y el usuario responsable de cada acción.| @Camilo | Estudiante |
+|[RF-12](RF_12)| Los administradores pueden cambiar el estado de un producto a "Disponible" o "No disponible" seleccionándolo y actualizando su estado, lo que afecta su visibilidad para los usuarios.| @Camilo | Paula|
+|[RF-13](RF_13)| El sistema registra automáticamente todas las acciones administrativas realizadas, guardando detalles como compras realizadas, el historial de cada usuario, los productos más vendidos, las transacciones fallidas o exitosas, la fecha, la hora y el usuario responsable de cada acción.| @Camilo | Paula|
+|[RF-14](RF_14)| Se debe implementar un listado en la interfaz donde el administrador pueda ver de manera clara las compras realizadas, el historial de cada usuario, los productos más vendidos, las transacciones fallidas o exitosas, la fecha, la hora y el usuario responsable de cada acción.| @Camilo | Paula|
 
 ## Requerimientos No funcionales
 
 | Requerimiento | Descripción | Rol | Usuario funcional |
 | - | - | - | - |
-|[RNF-01](RNF_01)| Debe ser accesible desde dispositivos móviles. | @Camilo | Estudiante |
-|[RNF-02](RNF_02)| El sistema debe garantizar que las contraseñas sean almacenadas de forma segura mediante técnicas de cifrado. Solo usuarios autenticados pueden acceder a sus datos personales. | @Camilo | Estudiante |
+|[RNF-01](RNF_01)| Debe ser accesible desde dispositivos móviles. | @Camilo | Paula|
+|[RNF-02](RNF_02)| El sistema debe garantizar que las contraseñas sean almacenadas de forma segura mediante técnicas de cifrado. Solo usuarios autenticados pueden acceder a sus datos personales. | @Camilo | Paula|
