@@ -9,4 +9,9 @@
 
 * [Requerimientos](Requerimientos)
 * [Historias de usuario](Historias_de_usuario)
+* [Backlog](Backlog)
+--------------------------------
+--------------------------------
+## Diseño UML de la solución
+* [Diseño UML de la solución](Diseño_UML_de_la_solución)
 --------------------------------
