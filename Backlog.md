@@ -1,6 +1,6 @@
 ## Historias de usuario
 ### Historias usuario
-| Código | HU | PHU* | Spring 1 | Spring 2 |
+| Código | HU | PHU | Spring 1 | Spring 2 |
 |-|-|-|-|-|
 | [HU-01](HU_01)  | Registro usuario | M |  | |
 | [HU-02](HU_02)  | Autenticación de Usuario |S | | |
@@ -11,7 +11,7 @@
 | [HU-07](HU_07) | Eliminar Producto del Carrito |S |  | |
 | [HU-08](HU_08) | Ver historial de Usuario |S | | |
 ### Historias administrador
-| Código | HU | PHU* | Spring 1 |  Spring 2 |
+| Código | HU | PHU | Spring 1 |  Spring 2 |
 |-|-|-|-|-|
 | [HU-09](HU_09) | Agregar Producto al Catálogo |XL | | |
 | [HU-10](HU_10) | Actualizar Estado de Producto |S|  | |
