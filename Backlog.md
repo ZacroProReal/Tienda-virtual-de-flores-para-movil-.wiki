@@ -2,7 +2,7 @@
 ### Historias usuario
 | Código | HU | PHU | Spring 1 | Spring 2 |
 |-|-|-|-|-|
-| [HU-01](HU_01)  | Registro usuario | M |  | |
+| [HU-01](HU_01)  | Registro usuario | L |  | |
 | [HU-02](HU_02)  | Autenticación de Usuario |S | | |
 | [HU-03](HU_03)  |  Actualización de Perfil |M |  | |
 | [HU-04](HU_04)  |  Eliminación de Cuenta |S | | |
