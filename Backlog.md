@@ -10,6 +10,7 @@
 | [HU-06](HU_06) | Modificar Cantidad en el Carrito |S | | |
 | [HU-07](HU_07) | Eliminar Producto del Carrito |S |  | |
 | [HU-08](HU_08) | Ver historial de Usuario |S | | |
+| [HU-09](HU_09) | Realizar compras |M | | |
 ### Historias administrador
 | Código | HU | PHU | Spring 1 |  Spring 2 |
 |-|-|-|-|-|
