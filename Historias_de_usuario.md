@@ -13,7 +13,7 @@
 ### Historias administrador
 | Código | Nombre | Descripción | Responsable |
 |-|-|-|-|
-| [HU-09](HU_09) | Agregar Producto al Catálogo | Como administrador, quiero poder agregar nuevos productos para ampliar la oferta disponible en la app. | @Camilo |
-| [HU-10](HU_10) | Actualizar Estado de Producto | Como administrador, quiero cambiar el estado de los productos para controlar qué artículos están disponibles o no disponibles para los usuarios. | @David |
+| [HU-09](HU_09) | Agregar Producto al Catálogo | Como administrador, quiero poder agregar nuevos productos para ampliar la disponibilidad de los productos en la app. | @Camilo |
+| [HU-10](HU_10) | Actualizar Estado de Producto | Como administrador, quiero cambiar el estado de los productos para controlar qué artículos están disponibles o no disponibles para la compra de los usuarios. | @David |
 | [HU-11](HU_11) |  Ver Historial Administrativo | Como administrador, quiero ver un registro de todas las acciones realizadas en la app para monitorear y auditar los procesos | @Camilo |
 
