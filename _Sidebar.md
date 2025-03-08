@@ -1,4 +1,4 @@
-## --------------------------------
+---------------------------------
 ## Modelo conceptual
 
 * [Enunciado del proyecto](Enunciado_de_proyecto)
