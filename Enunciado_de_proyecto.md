@@ -1,4 +1,4 @@
-# Florezza
+# Florezza 💐
 
 El presente proyecto consiste en el desarrollo de una aplicación móvil para ventas digitales de detalles florales, que permitirá a los usuarios comprar y vender flores de manera sencilla. La aplicación ofrecerá funciones de registro, autenticación, gestión de perfiles, carrito de compras y modificación de cantidades. Los administradores podrán gestionar el catálogo de productos y controlar su disponibilidad. Este sistema facilitará el comercio digital de arreglos florales, optimizando la experiencia de compra y venta en el sector.
 ### Objetivo
