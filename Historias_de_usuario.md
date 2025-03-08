@@ -10,7 +10,7 @@
 | [HU-06](HU_06) | Modificar Cantidad en el Carrito | Como usuario, quiero modificar la cantidad de productos en mi carrito para ajustar mi pedido según lo que necesito.| @David|
 | [HU-07](HU_07) | Eliminar Producto del Carrito | Como usuario, quiero eliminar productos del carrito si ya no deseo comprarlos.| @Camilo |
 | [HU-08](HU_08) | Ver historial de Usuario | Como usuario, quiero ver mi historial de compras y transferencias para tener un registro de mis actividades.| @David |
-| [HU-09](HU_09) | Ver historial de Usuario | Como usuario, realizar compras y generar el pedido.| @David |
+| [HU-09](HU_09) | Realizar compras | Como usuario, debo poder realizar compras y generar una facturación en la que se muestre los datos del comprador ,fecha, costo y la aprobación del pedido .| @David |
 ### Historias administrador
 | Código | Nombre | Descripción | Responsable |
 |-|-|-|-|
