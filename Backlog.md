@@ -1,11 +1,21 @@
 ## Historias de usuario
-### Historias usuario
-## Historia de usuario pivote
+
+### Historia de usuario pivote
 
 | Código | HU | PHU | Spring 1 | Spring 2 |horas |
 |-|-|-|-|-|-|
-| [HU-01](HU_01)  | Agregar Producto al Carrito| L | X | |
+| [HU-05](HU_05)  | Agregar Producto al Carrito| L | X | |
 
+|Código |descripción |Horas|
+|-|-|-|
+|1 |Desarrollo de la interfaz para agregar productos al carrito |4|
+|2 |Exponer los endpoints en el backend para agregar productos |5|
+|3 |Implementación de la lógica para gestionar productos en el carrito |5|
+|4 |Implementación en la base de datos para almacenar el carrito |4|
+|5 |Pruebas unitarias y de integración |5|
+|Total | |23|
+
+### Historias usuario
 | Código | HU | PHU | Spring 1 | Spring 2 |Horas|
 |-|-|-|-|-|-|
 | [HU-01](HU_01)  | Registro usuario | L | X | ||
