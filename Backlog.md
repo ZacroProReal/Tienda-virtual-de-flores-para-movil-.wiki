@@ -1,7 +1,7 @@
 ## Historias de usuario
 
 # Producto backlog
-### Historias usuario
+
 | Código | HU | PHU | Sprint 1 | Sprint 2 |Horas|
 |-|-|-|-|-|-|
 | [HU-01](HU_01)  | Registro usuario | L | X | ||
