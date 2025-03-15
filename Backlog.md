@@ -15,7 +15,7 @@
 |5 |Pruebas unitarias y de integración |5|
 |Total | |23|
 
-##Product backloguer
+# Product backloguer
 ### Historias usuario
 | Código | HU | PHU | Sprint 1 | Sprint 2 |Horas|
 |-|-|-|-|-|-|
@@ -35,4 +35,19 @@
 | [HU-10](HU_10) | Actualizar Estado de Producto |S| X | ||
 | [HU-11](HU_11) |  Ver Historial Administrativo |M | | X || |
 
-##Validacion de la historia pivote
+# Validacion de la historia pivote
+
+### Historia de usuario pivote
+
+| Código | HU | PHU | Sprint 1 | Sprint 2 |horas |
+|-|-|-|-|-|-|
+| [HU-05](HU_05)  | Agregar Producto al Carrito| L | X | |23|
+
+|Código |descripción |Horas|
+|-|-|-|
+|1 |Desarrollo de la interfaz para agregar productos al carrito |4|
+|2 |Exponer los endpoints en el backend para agregar productos |5|
+|3 |Implementación de la lógica para gestionar productos en el carrito |5|
+|4 |Implementación en la base de datos para almacenar el carrito |4|
+|5 |Pruebas unitarias y de integración |5|
+|Total | |23|
