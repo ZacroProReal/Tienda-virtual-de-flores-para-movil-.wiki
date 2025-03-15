@@ -23,7 +23,7 @@
 
 | Código | HU | PHU | Sprint 1 | Sprint 2 |horas |
 |-|-|-|-|-|-|
-| [HU-05](HU_05)  | Agregar Producto al Carrito| L | X | |23|
+| [HU-05](HU_05)  | Agregar Producto al Carrito| **L** | X | |23|
 
 |Código |descripción |Horas|
 |-|-|-|
