@@ -2,7 +2,7 @@
 
 ### Historia de usuario pivote
 
-| Código | HU | PHU | Spring 1 | Spring 2 |horas |
+| Código | HU | PHU | Sprint 1 | Sprint 2 |horas |
 |-|-|-|-|-|-|
 | [HU-05](HU_05)  | Agregar Producto al Carrito| L | X | |23|
 
@@ -16,7 +16,7 @@
 |Total | |23|
 
 ### Historias usuario
-| Código | HU | PHU | Spring 1 | Spring 2 |Horas|
+| Código | HU | PHU | Sprint 1 | Sprint 2 |Horas|
 |-|-|-|-|-|-|
 | [HU-01](HU_01)  | Registro usuario | L | X | ||
 | [HU-02](HU_02)  | Autenticación de Usuario |S | X | ||
@@ -28,7 +28,7 @@
 | [HU-08](HU_08) | Ver historial de Usuario |S | | X |||
 | [HU-09](HU_09) | Realizar compras |M | | X |||
 ### Historias administrador
-| Código | HU | PHU | Spring 1 |  Spring 2 |Horas|
+| Código | HU | PHU | Sprint 1 |  Sprint 2 |Horas|
 |-|-|-|-|-|-|
 | [HU-09](HU_09) | Agregar Producto al Catálogo |XL | X | ||
 | [HU-10](HU_10) | Actualizar Estado de Producto |S| X | ||
