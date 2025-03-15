@@ -15,7 +15,7 @@
 |5 |Pruebas unitarias y de integración |5|
 |Total | |23|
 
-# Product backlog
+# Producto backlog
 ### Historias usuario
 | Código | HU | PHU | Sprint 1 | Sprint 2 |Horas|
 |-|-|-|-|-|-|
@@ -28,12 +28,9 @@
 | [HU-07](HU_07) | Eliminar Producto del Carrito |S |  | X|||
 | [HU-08](HU_08) | Ver historial de Usuario |S | | X |||
 | [HU-09](HU_09) | Realizar compras |M | | X |||
-### Historias administrador
-| Código | HU | PHU | Sprint 1 |  Sprint 2 |Horas|
-|-|-|-|-|-|-|
-| [HU-09](HU_09) | Agregar Producto al Catálogo |XL | X | ||
-| [HU-10](HU_10) | Actualizar Estado de Producto |S| X | ||
-| [HU-11](HU_11) |  Ver Historial Administrativo |M | | X || |
+| [HU-10](HU_10) | Agregar Producto al Catálogo |XL | X | ||
+| [HU-11](HU_11) | Actualizar Estado de Producto |S| X | ||
+| [HU-12](HU_12) |  Ver Historial Administrativo |M | | X || |
 
 # Validacion de la historia pivote
 
