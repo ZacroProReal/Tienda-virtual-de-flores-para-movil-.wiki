@@ -4,7 +4,7 @@
 
 | Código | HU | PHU | Spring 1 | Spring 2 |horas |
 |-|-|-|-|-|-|
-| [HU-05](HU_05)  | Agregar Producto al Carrito| L | X | |
+| [HU-05](HU_05)  | Agregar Producto al Carrito| L | X | |23|
 
 |Código |descripción |Horas|
 |-|-|-|
