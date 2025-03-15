@@ -15,7 +15,7 @@
 |5 |Pruebas unitarias y de integración |5|
 |Total | |23|
 
-# Product backloguer
+# Product backlog
 ### Historias usuario
 | Código | HU | PHU | Sprint 1 | Sprint 2 |Horas|
 |-|-|-|-|-|-|
