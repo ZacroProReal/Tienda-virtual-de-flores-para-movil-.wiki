@@ -22,7 +22,7 @@
 | [HU-02](HU_02)  | Autenticación de Usuario |S | X | ||
 | [HU-03](HU_03)  |  Actualización de Perfil |M | X  | ||
 | [HU-04](HU_04)  |  Eliminación de Cuenta |S | | X |||
-| [HU-05](HU_05) | Agregar Producto al Carrito |L | X |  ||
+| [HU-05](HU_05) | Agregar Producto al Carrito |L | X |  |23|
 | [HU-06](HU_06) | Modificar Cantidad en el Carrito |S | X | ||
 | [HU-07](HU_07) | Eliminar Producto del Carrito |S |  | X |||
 | [HU-08](HU_08) | Ver historial de Usuario |S | | X |||
