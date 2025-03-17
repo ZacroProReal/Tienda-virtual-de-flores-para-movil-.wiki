@@ -13,4 +13,5 @@
 --------------------------------
 ## Diseño UML de la solución
 * [Diseño UML de la solución](Diseño_UML_de_la_solución)
+* [Daily sprint](Daily sprints)
 --------------------------------
