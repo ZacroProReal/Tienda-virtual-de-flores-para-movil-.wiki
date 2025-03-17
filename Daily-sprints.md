@@ -1,4 +1,4 @@
-## Daily Sprints
+## Daily sprints
 
 | HU | DEARROLLADOR | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
