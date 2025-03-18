@@ -1,8 +1,19 @@
-## Daily sprints
+## Daily sprint 1
 
-| HU | DEARROLLADOR | Que hice | Que hago | Que voy hacer |
+#### Daily 1. Fecha: 19-03-2025 10:00 am
+----------------------------------------------------------------------------------------------
+
+Asistentes: ⬜ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ⬜ `_Camilo David_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| HU1 | - | - | -| -|
-| HU2| -| -| -| -|
-| HU10|  -| -| -| -|
-| HU11| -| -| -| -|
+| HU1 |David| - | -| -|
+| HU2| David| -| -| -|
+
+#### Daily 2. Fecha: 19-03-2025 1:00 pm
+----------------------------------------------------------------------------------------------
+
+Asistentes: ⬜ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ⬜ `_Camilo David_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| HU15| Camilo | -| -| -|
+| HU16| Camilo | -| -| -|
