@@ -2,20 +2,25 @@
 
 # Producto backlog
 
-| Código | HU | PHU | Sprint 1 | Sprint 2 |Horas|
-|-|-|-|-|-|-|
-| [HU-01](HU_01)  | Registro usuario | L | X | ||
-| [HU-02](HU_02)  | Autenticación de Usuario |S | X | ||
-| [HU-03](HU_03)  |  Actualización de Perfil |M |   | ||
-| [HU-04](HU_04)  |  Eliminación de Cuenta |S | |  |||
-| [HU-05](HU_05) | Agregar Producto al Carrito |L |  |  |23|
-| [HU-06](HU_06) | Modificar Cantidad en el Carrito |S |  | ||
-| [HU-07](HU_07) | Eliminar Producto del Carrito |S |  | X|||
-| [HU-08](HU_08) | Ver historial de Usuario |S | | X |||
-| [HU-09](HU_09) | Realizar compras |M | | X |||
-| [HU-10](HU_10) | Agregar Producto al Catálogo |XL | X | ||
-| [HU-11](HU_11) | Actualizar Estado de Producto |S| X | ||
-| [HU-12](HU_12) |  Ver Historial Administrativo |M | | X || |
+| Código | HU | PHU | Sprint 1 | Sprint 2 | Sprint 5 | Sprint 4 |Horas|
+|-|-|-|-|-|-|-|-|
+| [HU-01](HU_01)  | Registro usuario | L | X | ||||
+| [HU-02](HU_02)  | Autenticación de Usuario |S | X | ||||
+| [HU-03](HU_03)  |  Actualización de Perfil |M |   | ||||
+| [HU-04](HU_04)  |  Cerrar sesión |S | |  |||||
+| [HU-05](HU_05)  |  Eliminación de Cuenta |S | |||||
+| [HU-06](HU_06)  | Buscar producto |S | |  ||||
+| [HU-07](HU_07)  | Ver listado de productos |S | |  ||||
+| [HU-08](HU_08) | Agregar Producto al Carrito |L |  |||  |23|
+| [HU-09](HU_09)  | Ver productos del carrito |S | |  ||||
+| [HU-10](HU_10) | Modificar Cantidad en el Carrito |S |  | ||||
+| [HU-11](HU_11) | Eliminar Producto del Carrito |S |  | X||||
+| [HU-12](HU_12) | Ver historial de Usuario |S | | X ||||
+| [HU-13](HU_13) | Realizar compras |M | | X ||||
+| [HU-14](HU_14) | Generar factura |M | | X ||||
+| [HU-15](HU_15) | Agregar Producto al Catálogo |XL | X | ||||
+| [HU-16](HU_16) | Actualizar Estado de Producto |S| X | ||||
+| [HU-17](HU_17) |  Ver Historial Administrativo |M | | X || ||
 
 # Validacion de la historia pivote
 
