@@ -1,6 +1,6 @@
 ## Daily sprint 1
 
-#### Daily 1. Fecha: 19-03-2025 10:00 am
+#### Daily 1. Fecha: 20-03-2025 10:00 am
 ----------------------------------------------------------------------------------------------
 
 Asistentes: ⬜ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ⬜ `_Camilo David_` - Developer 
@@ -9,7 +9,7 @@ Asistentes: ⬜ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ⬜ 
 | HU1 |David| - | -| -|
 | HU2| David| -| -| -|
 
-#### Daily 2. Fecha: 19-03-2025 1:00 pm
+#### Daily 2. Fecha: 20-03-2025 1:00 pm
 ----------------------------------------------------------------------------------------------
 
 Asistentes: ⬜ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ⬜ `_Camilo David_` - Developer 
