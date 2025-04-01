@@ -6,7 +6,7 @@
 |-|-|-|-|-|-|-|-|
 | [HU-01](HU_01)  | Registro usuario | M | X | ||||
 | [HU-02](HU_02)  | Autenticación de Usuario |S | X | ||||
-| [HU-03](HU_03)  |  Actualización de Perfil |S |   | ||||
+| [HU-03](HU_03)  |  Actualización de Perfil |S | X  | ||||
 | [HU-04](HU_04)  |  Cerrar sesión |S | |  |||||
 | [HU-05](HU_05)  |  Eliminación de Cuenta |S | |||||
 | [HU-06](HU_06)  | Buscar producto |S | |  ||||
