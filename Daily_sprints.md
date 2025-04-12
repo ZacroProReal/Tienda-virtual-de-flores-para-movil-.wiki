@@ -14,7 +14,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-02](HU_02)| David| - |- | -|
+| [HU-02](HU_02)| David| añadir la opcion de producto |verificar si se conoce  |conectar con la base de datos|
 
 
 #### Daily 3. Fecha: 02-04-2025 1:00 pm
