@@ -18,9 +18,19 @@
 | [HU-12](HU_12) | Ver historial de Usuario |S | | X ||||
 | [HU-13](HU_13) | Realizar compras |M | | X ||||
 | [HU-14](HU_14) | Generar factura |M | | X ||||
-| [HU-15](HU_15) | Agregar Producto al Catálogo |XL | X | ||||
+| [HU-15](HU_15) | Agregar Producto al Catálogo |L | X | ||||
 | [HU-16](HU_16) | Actualizar Estado de Producto |S| X | ||||
 | [HU-17](HU_17) |  Ver Historial Administrativo |M | | X || ||
+
+# Sprint 1 - Backlog
+
+| Código | Historia de Usuario Base |
+|-|-|
+|ID |[HU-15](HU_15)|
+|Titulo|Ver listado de productos|
+|Descripcion||
+|Puntos de Historia de Usuario asignados a la historia|8|
+|Sumatoria de horas|23|
 
 # Validacion de la historia pivote
 
@@ -28,7 +38,8 @@
 
 | Código | HU | PHU | Sprint 1 | Sprint 2 |horas |
 |-|-|-|-|-|-|
-| [HU-05](HU_05)  | Agregar Producto al Carrito| **L** | X | |23|
+| [HU-15](HU_15)  | Agregar Producto al Carrito| **L** | X | |23|
+
 
 |Código |descripción |Horas|
 |-|-|-|
