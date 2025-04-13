@@ -10,7 +10,7 @@
 | [HU-04](HU_04)  |  Cerrar sesión |S | |  |||||
 | [HU-05](HU_05)  |  Eliminación de Cuenta |S | |||||
 | [HU-06](HU_06)  | Buscar producto |S | |  ||||
-| [HU-07](HU_07)  | Ver listado de productos |S | |  ||||
+| [HU-07](HU_07)  | Ver listado de productos |S |X|  ||||
 | [HU-08](HU_08) | Agregar Producto al Carrito |L |  |||  ||
 | [HU-09](HU_09)  | Ver productos del carrito |S | |  ||||
 | [HU-10](HU_10) | Modificar Cantidad en el Carrito |S |  | ||||
