@@ -23,4 +23,4 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-07](HU_07)  | Camilo |||  ||||
+| [HU-07](HU_07)  | Camilo |Creé el modelo y la entidad de Producto en la base de datos| Estoy desarrollando el endpoint GET /productos  |Implementaré validaciones y pruebas unitarias para el endpoint|
