@@ -7,8 +7,8 @@
 | [HU-03](HU_03)  |  Actualización de Perfil |Como usuario autenticado, quiero poder actualizar mi información personal, incluyendo nombre, correo electrónico, contraseña, teléfono, dirección y otros datos relevantes, para asegurar que mi perfil esté siempre actualizado y refleje mi información más reciente en el sistema.| @Camilo |
 | [HU-04](HU_04)  | Cerrar sesión |Como usuario, quiero cerrar sesión en mi cuenta para garantizar la privacidad y seguridad de mi información personal y evitar accesos no autorizados desde mi dispositivo o desde otros dispositivos en los que haya iniciado sesión previamente.| @Camilo |
 | [HU-05](HU_05)  |  Eliminación de Cuenta | Como usuario, quiero poder eliminar mi cuenta cuando ya no desee usar la app para proteger mis datos.| @David|
-|[HU-06](HU_06)| Buscar producto |Como usuario, quiero buscar productos en la tienda utilizando un buscador para encontrar fácilmente lo que necesito.|@David|
-|[HU-07](HU_07)| Ver listado de productos |Como usuario, quiero ver un listado de productos disponibles en la tienda para explorar las opciones de compra.|@Camilo|
+|[HU-06](HU_06)| Buscar producto |Como usuario, quiero buscar productos en la tienda utilizando un buscador para encontrar fácilmente lo que necesito.|@Camilo|
+|[HU-07](HU_07)| Ver listado de productos |Como usuario, quiero ver un listado de productos disponibles en la tienda para explorar las opciones de compra.|@David|
 | [HU-08](HU_08) | Agregar Producto al Carrito | Como usuario, quiero agregar productos al carrito para poder comprarlos luego.| @Camilo |
 | [HU-09](HU_09) | Ver Productos del carrito |Como usuario, quiero visualizar los productos agregados al carrito para revisar mi selección antes de proceder con la compra.|@David|
 | [HU-10](HU_10) | Modificar Cantidad en el Carrito | Como usuario, quiero modificar la cantidad de productos en mi carrito para ajustar mi pedido según lo que necesito.| @David|
