@@ -4,12 +4,12 @@
 
 | Código | HU | PHU | Sprint 1 | Sprint 2 | Sprint 5 | Sprint 4 |Horas|
 |-|-|-|-|-|-|-|-|
-| [HU-01](HU_01)  | Registro usuario | M | X | ||||
-| [HU-02](HU_02)  | Autenticación de Usuario |S | X | ||||
-| [HU-03](HU_03)  |  Actualización de Perfil |S | X  | ||||
+| [HU-01](HU_01)  | Registro usuario | M | | ||||
+| [HU-02](HU_02)  | Autenticación de Usuario |S | | ||||
+| [HU-03](HU_03)  |  Actualización de Perfil |S |  | ||||
 | [HU-04](HU_04)  |  Cerrar sesión |S | |  |||||
 | [HU-05](HU_05)  |  Eliminación de Cuenta |S | |||||
-| [HU-06](HU_06)  | Buscar producto |S | |  ||||
+| [HU-06](HU_06)  | Buscar producto |S |X |  ||||
 | [HU-07](HU_07)  | Ver listado de productos |S |X|  ||||
 | [HU-08](HU_08) | Agregar Producto al Carrito |L |  |||  ||
 | [HU-09](HU_09)  | Ver productos del carrito |S | |  ||||
