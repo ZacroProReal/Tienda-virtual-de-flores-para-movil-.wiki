@@ -15,8 +15,8 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-15](HU_15)| Camilo | Se agregaron los datos en la base de datos | Se verifica la parte del backend y se examinan posibles fallas para dejar listo su funcionalidad| Se da inicio a la historia de usuario de ver listado de productos|
-| [HU-16](HU_16)| David | Se implementa la edición de información del producto |Modificar los cambios de inventario realizados | Se da inicio a la historia de usuario de buscar productos |
+| [HU-15](HU_15)| Camilo | Se agregaron los datos en la base de datos | Se verifica la parte del backend y se examinan posibles fallas para dejar listo su funcionalidad|Se da inicio a la historia de usuario de buscar productos |
+| [HU-16](HU_16)| David | Se implementa la edición de información del producto |Modificar los cambios de inventario realizados | Se da inicio a la historia de usuario de ver listado de productos |
 
 
 #### Daily 3. Fecha: 09-04-2025 1:00 pm
@@ -24,4 +24,13 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-07](HU_07)  | Camilo |Creé el modelo y la entidad de Producto en la base de datos| Estoy desarrollando el endpoint GET /productos  |Implementaré validaciones y pruebas unitarias para el endpoint|
+| [HU-06](HU_06) | Camilo | Se dio inicio a la lógica de implementación del método productos | implementar el método de buscar productos usando  buscar productos por nombre | Se verificara errores en el método  en el backend y su implementación correcta en la base de datos |
+| [HU-07](HU_07)  | David | Se inicia la historia de usuario de Ver listado de productos | Se implementa la lógica para obtener el listado de productos mediante el uso del repositorio Productos Repositorio |Se implementara el método findAll() para recuperar todos los registros almacenados en la base de datos|
+
+#### Daily 4. Fecha: 11-04-2025 1:00 pm
+----------------------------------------------------------------------------------------------
+Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| [HU-06](HU_06) | Camilo | Se verificaron errores en el método  en el backend usando el Api Tester | Verificar que los datos implementados en la base de datos coincidan con los de la búsqueda | Se dará inicio a la historia HU-08 Agregar productos al carrito |
+| [HU-07](HU_07)  | David |Se implemento el método findAll() para recuperar todos los registros almacenados en la base de datos | Verificare que los datos se muestren correctamente con todos los campos y productos añadidos| Se dará inicio a la historia HU-11 Eliminar Producto del Carrito |
