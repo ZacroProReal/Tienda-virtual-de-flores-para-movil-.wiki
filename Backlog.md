@@ -2,7 +2,7 @@
 
 # Producto backlog
 
-| Código | HU | PHU | Sprint 1 | Sprint 2 | Sprint 5 | Sprint 4 |Horas|
+| Código | HU | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |Horas|
 |-|-|-|-|-|-|-|-|
 | [HU-01](HU_01)  | Registro usuario | M | | ||||
 | [HU-02](HU_02)  | Autenticación de Usuario |S | | ||||
