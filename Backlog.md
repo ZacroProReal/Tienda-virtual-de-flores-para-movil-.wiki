@@ -12,15 +12,15 @@
 | [HU-06](HU_06)  | Buscar producto |S |X |  ||||
 | [HU-07](HU_07)  | Ver listado de productos |S |X|  ||||
 | [HU-08](HU_08) | Agregar Producto al Carrito |L || X ||  ||
-| [HU-09](HU_09)  | Ver productos del carrito |S | |  ||||
-| [HU-10](HU_10) | Modificar Cantidad en el Carrito |S |  | ||||
+| [HU-09](HU_09)  | Ver productos del carrito |S | | X ||||
+| [HU-10](HU_10) | Modificar Cantidad en el Carrito |S |  | X ||||
 | [HU-11](HU_11) | Eliminar Producto del Carrito |S |  | X||||
-| [HU-12](HU_12) | Ver historial de Usuario |S | | X ||||
-| [HU-13](HU_13) | Realizar compras |M | | X ||||
-| [HU-14](HU_14) | Generar factura |M | | X ||||
+| [HU-12](HU_12) | Ver historial de Usuario |S | | ||||
+| [HU-13](HU_13) | Realizar compras |M | | ||||
+| [HU-14](HU_14) | Generar factura |M | | ||||
 | [HU-15](HU_15) | Agregar Producto al Catálogo |L | X | ||||
 | [HU-16](HU_16) | Actualizar Estado de Producto |S| X | ||||
-| [HU-17](HU_17) |  Ver Historial Administrativo |M | | X || ||
+| [HU-17](HU_17) |  Ver Historial Administrativo |M | |  || ||
 
 # Sprint 1 - Backlog
 
