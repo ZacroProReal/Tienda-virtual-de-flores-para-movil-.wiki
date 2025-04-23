@@ -32,5 +32,21 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-06](HU_06) | Camilo | Se verificaron errores en el método  en el backend usando el Api Tester | Verificar que los datos implementados en la base de datos coincidan con los de la búsqueda | Se dará inicio a la historia HU-08 Agregar productos al carrito |
-| [HU-07](HU_07)  | David |Se implemento el método findAll() para recuperar todos los registros almacenados en la base de datos | Verificare que los datos se muestren correctamente con todos los campos y productos añadidos| Se dará inicio a la historia HU-11 Eliminar Producto del Carrito |
+| [HU-06](HU_06) | Camilo | Se verificaron errores en el método  en el backend usando el Api Tester | Verificar que los datos implementados en la base de datos coincidan con los de la búsqueda | Se dará inicio a la historia HU-01 Registro de usuario |
+| [HU-07](HU_07)  | David |Se implemento el método findAll() para recuperar todos los registros almacenados en la base de datos | Verificare que los datos se muestren correctamente con todos los campos y productos añadidos| Se dará inicio a la historia HU-03 Actualización del perfil |
+
+#### Daily 5. Fecha: 16-04-2025 1:00 pm
+----------------------------------------------------------------------------------------------
+Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| [HU-01](HU_01) | Camilo | Se inicio la lógica y los atributos en relación a el registro de usuario y su rol respectivo (administrador o cliente) | implemento la logica de registro en la base de datos añadiéndole a cada usuario un carrito de compra para almacenar sus productos| Daré inicio a las pruebas para verificar que su funcionalidad sea correcta |
+| [HU-03](HU_03)  | David |Iniciare la implementación de la lógica que permita Actualizar el perfil de usuario | Añado el método correspondiente a actualizar en usuario servicios definiendo los campos que serán modificables por el usuario| realizare las pruebas en las cuales pueda realizar la modificación correcta del usuario |
+
+#### Daily 6. Fecha: 18-04-2025 1:00 pm
+----------------------------------------------------------------------------------------------
+Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| [HU-01](HU_01) | Camilo | Se implmento la funcionalidad GET en el controlador para realizar las pruebas de registro del usuario en Api Tester | Verificar que los datos implementados en la base de datos registrados se realicen correctamente, tanto como la implementación de su carrito con relación uno a uno  entre usuario y carrito | Se dará inicio a la historia HU-01 Registro de usuario |
+| [HU-03](HU_03)  | David | Se implemento el PUT en el controlador para actualizar la tabla de usuarios y el id corresponidente que se desea modificar| Verificare que los datos se actualizaran correctamente en la base de datos | Se dará inicio a la historia HU-03 Actualización del perfil |
