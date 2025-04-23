@@ -57,8 +57,8 @@
 |ID |[HU-01](HU_01)|
 |Titulo|Registro de usuario|
 |Descripcion||
-|Puntos de Historia de Usuario asignados a la historia|8|
-|Sumatoria de horas|23|
+|Puntos de Historia de Usuario asignados a la historia|5|
+|Sumatoria de horas|18|
 
 ## Validacion de la historia pivote
 
