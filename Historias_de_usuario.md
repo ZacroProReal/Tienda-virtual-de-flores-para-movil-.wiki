@@ -11,7 +11,7 @@
 |[HU-07](HU_07)| Ver listado de productos |Como usuario, quiero ver un listado de productos disponibles en la tienda para explorar las opciones de compra.|@David|
 | [HU-08](HU_08) | Agregar Producto al Carrito | Como usuario, quiero agregar productos al carrito para poder comprarlos luego.| @Camilo |
 | [HU-09](HU_09) | Ver Productos del carrito |Como usuario, quiero visualizar los productos agregados al carrito para revisar mi selección antes de proceder con la compra.|@David|
-| [HU-10](HU_10) | Modificar Cantidad en el Carrito | Como usuario, quiero modificar la cantidad de productos en mi carrito para ajustar mi pedido según lo que necesito.| @David|
+| [HU-10](HU_10) | Modificar Cantidad de producto en el Carrito | Como usuario, quiero modificar la cantidad de productos en mi carrito para ajustar mi pedido según lo que necesito.| @David|
 | [HU-11](HU_11) | Eliminar Producto del Carrito | Como usuario, quiero eliminar productos del carrito si ya no deseo comprarlos.| @Camilo |
 | [HU-12](HU_12) | Ver historial de Usuario | Como usuario, quiero ver mi historial de compras y transferencias para tener un registro de mis actividades.| @David |
 | [HU-13](HU_13) | Realizar compras | Como usuario, quiero completar la compra de los productos en mi carrito para adquirirlos de manera segura y rápida.| @David |
