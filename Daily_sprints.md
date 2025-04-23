@@ -49,20 +49,20 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-01](HU_01) | Camilo | Se implmento la funcionalidad GET en el controlador para realizar las pruebas de registro del usuario en Api Tester | Verificar que los datos implementados en la base de datos registrados se realicen correctamente, tanto como la implementación de su carrito con relación uno a uno  entre usuario y carrito | Se dará inicio a la historia HU-08 Agregar producto al carrito|
-| [HU-03](HU_03)  | David | Se implemento el PUT en el controlador para actualizar la tabla de usuarios y el id corresponidente que se desea modificar| Verificare que los datos se actualizaran correctamente en la base de datos | Se dará inicio a la historia HU-09 Ver productos del carrito|
+| [HU-03](HU_03)  | David | Se implemento el PUT en el controlador para actualizar la tabla de usuarios y el id correspondiente que se desea modificar| Verificare que los datos se actualizaran correctamente en la base de datos | Se dará inicio a la historia HU-09 Ver productos del carrito|
 
 #### Daily 7. Fecha: 18-04-2025 9:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-01](HU_01) | Camilo |  |  ||
-| [HU-03](HU_03)  | David | | | |
+| [HU-08](HU_08) | Camilo |Se inició la historia de usuario de ver historial del usuario |Se implementa la lógica para obtener el historial mediante el repositorio Historial Repositorio|Se verificará que los datos mostrados sean los correspondientes al historial del usuario en la base de datos|
+| [HU-09](HU_09)  | David |Se inició la historia de usuario de ver productos del carrito |Se implementa la lógica para obtener el listado de productos del carrito mediante el repositorio CarritoRepositorio |Se verificará que los productos del carrito se muestren correctamente según el usuario asociado |
 
 #### Daily 8. Fecha: 23-04-2025 1:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-01](HU_01) | Camilo | |  | |
-| [HU-03](HU_03)  | David |  ||
+| [HU-01](HU_01) | Camilo |Se implementó el método para obtener el historial del usuario asociado al carrito usando su identificador. |Verificar que el historial del usuario muestre correctamente los productos agregados previamente al carrito.  | Se dará inicio a la historia HU-11 Eliminar productos del historial.|
+| [HU-03](HU_03)  | David |Se implementó el método para listar todos los productos asociados a un carrito específico.| Verificar que los productos del carrito se muestren correctamente con todos sus atributos relacionados.|Se dará inicio a la historia HU-12 Generar factura.|
