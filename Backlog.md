@@ -27,12 +27,12 @@
 | Código | Historia de Usuario Base |
 |-|-|
 |ID |[HU-15](HU_15)|
-|Titulo|Ver listado de productos|
+|Titulo| Agregar Producto al Carrito|
 |Descripcion||
 |Puntos de Historia de Usuario asignados a la historia|8|
 |Sumatoria de horas|23|
 
-# Validacion de la historia pivote
+## Validacion de la historia pivote
 
 ### Historia de usuario pivote
 
@@ -49,3 +49,31 @@
 |4 |Implementación en la base de datos para almacenar el carrito |4|
 |5 |Pruebas unitarias y de integración |5|
 |Total | |23|
+
+# Sprint 2 - Backlog
+
+| Código | Historia de Usuario Base |
+|-|-|
+|ID |[HU-01](HU_01)|
+|Titulo|Registro de usuario|
+|Descripcion||
+|Puntos de Historia de Usuario asignados a la historia|8|
+|Sumatoria de horas|23|
+
+## Validacion de la historia pivote
+
+### Historia de usuario pivote
+
+| Código | HU | PHU | Sprint 1 | Sprint 2 |horas |
+|-|-|-|-|-|-|
+| [HU-01](HU_01)  | Agregar Producto al Carrito| **M** | |X|18|
+
+
+|Código |descripción |Horas|
+|-|-|-|
+|1 |Desarrollo de la interfaz para registro del usuario |5|
+|2 |Exponer los endpoints en el backend para registrar usuarios |3|
+|3 |Implementación de la lógica para gestionar registros de los usuarios |4|
+|4 |Implementación en la base de datos para almacenar usuarios |4|
+|5 |Pruebas unitarias y de integración |2|
+|Total | |18|
