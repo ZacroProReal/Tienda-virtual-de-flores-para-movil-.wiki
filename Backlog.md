@@ -13,8 +13,8 @@
 | [HU-07](HU_07)  | Ver listado de productos |S |X|  ||||
 | [HU-08](HU_08) | Agregar Producto al Carrito |L || X ||  ||
 | [HU-09](HU_09)  | Ver productos del carrito |S | | X ||||
-| [HU-10](HU_10) | Modificar Cantidad en el Carrito |S |  | X ||||
-| [HU-11](HU_11) | Eliminar Producto del Carrito |S |  | X||||
+| [HU-10](HU_10) | Modificar Cantidad en el Carrito |S |  | ||||
+| [HU-11](HU_11) | Eliminar Producto del Carrito |S |  | ||||
 | [HU-12](HU_12) | Ver historial de Usuario |S | | ||||
 | [HU-13](HU_13) | Realizar compras |M | | ||||
 | [HU-14](HU_14) | Generar factura |M | | ||||
