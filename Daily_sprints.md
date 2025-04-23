@@ -50,3 +50,19 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 | -| -| -| -|-|
 | [HU-01](HU_01) | Camilo | Se implmento la funcionalidad GET en el controlador para realizar las pruebas de registro del usuario en Api Tester | Verificar que los datos implementados en la base de datos registrados se realicen correctamente, tanto como la implementación de su carrito con relación uno a uno  entre usuario y carrito | Se dará inicio a la historia HU-08 Agregar producto al carrito|
 | [HU-03](HU_03)  | David | Se implemento el PUT en el controlador para actualizar la tabla de usuarios y el id corresponidente que se desea modificar| Verificare que los datos se actualizaran correctamente en la base de datos | Se dará inicio a la historia HU-09 Ver productos del carrito|
+
+#### Daily 7. Fecha: 18-04-2025 9:00 pm
+----------------------------------------------------------------------------------------------
+Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| [HU-01](HU_01) | Camilo | Se implmento la funcionalidad GET en el controlador para realizar las pruebas de registro del usuario en Api Tester | Verificar que los datos implementados en la base de datos registrados se realicen correctamente, tanto como la implementación de su carrito con relación uno a uno  entre usuario y carrito | Se dará inicio a la historia HU-08 Agregar producto al carrito|
+| [HU-03](HU_03)  | David | Se implemento el PUT en el controlador para actualizar la tabla de usuarios y el id corresponidente que se desea modificar| Verificare que los datos se actualizaran correctamente en la base de datos | Se dará inicio a la historia HU-09 Ver productos del carrito|
+
+#### Daily 8. Fecha: 23-04-2025 1:00 pm
+----------------------------------------------------------------------------------------------
+Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| [HU-01](HU_01) | Camilo | Se implmento la funcionalidad GET en el controlador para realizar las pruebas de registro del usuario en Api Tester | Verificar que los datos implementados en la base de datos registrados se realicen correctamente, tanto como la implementación de su carrito con relación uno a uno  entre usuario y carrito | Se dará inicio a la historia HU-08 Agregar producto al carrito|
+| [HU-03](HU_03)  | David | Se implemento el PUT en el controlador para actualizar la tabla de usuarios y el id corresponidente que se desea modificar| Verificare que los datos se actualizaran correctamente en la base de datos | Se dará inicio a la historia HU-09 Ver productos del carrito|
