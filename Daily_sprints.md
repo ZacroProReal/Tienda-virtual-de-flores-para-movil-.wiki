@@ -4,7 +4,7 @@
 #### Daily 1. Fecha: 02-04-2025 1:00 pm
 ----------------------------------------------------------------------------------------------
 
-Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-15](HU_15)| Camilo | Se dio la opción de la función de poder agregar un producto | Se conecta con la base de datos| Almacenar los datos de los productos|
@@ -12,7 +12,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 
 #### Daily 2. Fecha: 04-04-2025 1:00 pm
 ----------------------------------------------------------------------------------------------
-Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-15](HU_15)| Camilo | Se agregaron los datos en la base de datos | Se verifica la parte del backend y se examinan posibles fallas para dejar listo su funcionalidad|Se da inicio a la historia de usuario de buscar productos |
@@ -21,7 +21,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 
 #### Daily 3. Fecha: 09-04-2025 1:00 pm
 ----------------------------------------------------------------------------------------------
-Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-06](HU_06) | Camilo | Se dio inicio a la lógica de implementación del método productos | implementar el método de buscar productos usando  buscar productos por nombre | Se verificara errores en el método  en el backend y su implementación correcta en la base de datos |
@@ -29,7 +29,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 
 #### Daily 4. Fecha: 11-04-2025 1:00 pm
 ----------------------------------------------------------------------------------------------
-Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅ `_David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-06](HU_06) | Camilo | Se verificaron errores en el método  en el backend usando el Api Tester | Verificar que los datos implementados en la base de datos coincidan con los de la búsqueda | Se dará inicio a la historia HU-01 Registro de usuario |
@@ -37,7 +37,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 
 #### Daily 5. Fecha: 15-04-2025 1:00 pm
 ----------------------------------------------------------------------------------------------
-Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅ `_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-01](HU_01) | Camilo | Se inicio la lógica y los atributos en relación a el registro de usuario y su rol respectivo (administrador o cliente) | implemento la logica de registro en la base de datos añadiéndole a cada usuario un carrito de compra para almacenar sus productos| Daré inicio a las pruebas para verificar que su funcionalidad sea correcta |
@@ -45,7 +45,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 
 #### Daily 6. Fecha: 17-04-2025 1:00 pm
 ----------------------------------------------------------------------------------------------
-Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-01](HU_01) | Camilo | Se implmento la funcionalidad GET en el controlador para realizar las pruebas de registro del usuario en Api Tester | Verificar que los datos implementados en la base de datos registrados se realicen correctamente, tanto como la implementación de su carrito con relación uno a uno  entre usuario y carrito | Se dará inicio a la historia HU-08 Agregar producto al carrito|
@@ -53,7 +53,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 
 #### Daily 7. Fecha: 18-04-2025 9:00 pm
 ----------------------------------------------------------------------------------------------
-Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-08](HU_08) | Camilo |Se inició la historia de usuario de ver historial del usuario |Se implementa la lógica para obtener el historial mediante el repositorio Historial Repositorio|Se verificará que los datos mostrados sean los correspondientes al historial del usuario en la base de datos|
@@ -61,7 +61,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`
 
 #### Daily 8. Fecha: 23-04-2025 1:00 pm
 ----------------------------------------------------------------------------------------------
-Asistentes: ✅ `_David_ ` - Scrum Master- ✅ `_Camilo_` - Product Owner - ✅`_Camilo David_` - Developer 
+Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-01](HU_01) | Camilo |Se implementó el método para obtener el historial del usuario asociado al carrito usando su identificador. |Verificar que el historial del usuario muestre correctamente los productos agregados previamente al carrito.  | Se dará inicio a la historia HU-11 Eliminar productos del historial.|
