@@ -64,8 +64,8 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camil
 Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-01](HU_01) | Camilo |Se implementó el método para obtener el historial del usuario asociado al carrito usando su identificador. |Verificar que el historial del usuario muestre correctamente los productos agregados previamente al carrito.  | Se dará inicio a la historia HU-02 Autenticación de usuario.|
-| [HU-03](HU_03)  | David |Se implementó el método para listar todos los productos asociados a un carrito específico.| Verificar que los productos del carrito se muestren correctamente con todos sus atributos relacionados.|Se dará inicio a la historia HU-04 Cerrar sesión.|
+| [HU-08](HU_08) | Camilo |Se implementó el método para obtener el historial del usuario asociado al carrito usando su identificador. |Verificar que el historial del usuario muestre correctamente los productos agregados previamente al carrito.  | Se dará inicio a la historia HU-02 Autenticación de usuario.|
+| [HU-09](HU_09)  | David |Se implementó el método para listar todos los productos asociados a un carrito específico.| Verificar que los productos del carrito se muestren correctamente con todos sus atributos relacionados.|Se dará inicio a la historia HU-04 Cerrar sesión.|
 
 #### Daily 9. Fecha: 01-05-2025 6:00 pm
 ----------------------------------------------------------------------------------------------
