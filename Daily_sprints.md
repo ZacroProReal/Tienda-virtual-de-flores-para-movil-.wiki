@@ -65,11 +65,19 @@ Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-08](HU_08) | Camilo |Se implementó el método para obtener el historial del usuario asociado al carrito usando su identificador. |Verificar que el historial del usuario muestre correctamente los productos agregados previamente al carrito.  | Se dará inicio a la historia HU-02 Autenticación de usuario.|
-| [HU-09](HU_09)  | David |Se implementó el método para listar todos los productos asociados a un carrito específico.| Verificar que los productos del carrito se muestren correctamente con todos sus atributos relacionados.|Se dará inicio a la historia HU-04 Cerrar sesión.|
+| [HU-09](HU_09)  | David |Se implementó el método para listar todos los productos asociados a un carrito específico.| Verificar que los productos del carrito se muestren correctamente con todos sus atributos relacionados.| Se dará inicio a la historia HU-04 Cerrar sesión.|
 
-#### Daily 9. Fecha: 01-05-2025 6:00 pm
+#### Daily 9. Fecha: 29-05-2025 4:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-02](HU_02) | Camilo |Se implementó el método para obtener el historial del usuario asociado al carrito usando su identificador. |Verificar que el historial del usuario muestre correctamente los productos agregados previamente al carrito.  | Se dará inicio a la historia HU-02 Autenticación de usuario.|
+| [HU-02](HU_02) | Camilo |Se inició la historia Autenticación de usuario | Agregar las clases necesarias como LoginDto, AutenticacionServicio, AutenticacionControlador para poder iniciar las funcionalidades y Endpoints | Añadire el metodo de autenticación con la funcionalidad de descifrar la contraseña como medio de seguridad.|
+
+
+#### Daily 10. Fecha: 01-05-2025 6:00 pm
+----------------------------------------------------------------------------------------------
+Asistentes: ✅ `_David_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| [HU-02](HU_02) | Camilo | Añadí el método para la autenticación del usuario con el descifrado de contraseña | Realizar pruebas de funcionamiento usando los Endpoints en Talend Api Tester y verificando que funcione correctamente | Se dará inicio a la historia HU-11 Eliminar Producto del Carrito.|
