@@ -56,16 +56,16 @@ Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-08](HU_08) | Camilo |Se inició la historia de usuario de ver historial del usuario |Se implementa la lógica para obtener el historial mediante el repositorio Historial Repositorio|Se verificará que los datos mostrados sean los correspondientes al historial del usuario en la base de datos|
-| [HU-09](HU_09)  | David |Se inició la historia de usuario de ver productos del carrito |Se implementa la lógica para obtener el listado de productos del carrito mediante el repositorio CarritoRepositorio |Se verificará que los productos del carrito se muestren correctamente según el usuario asociado |
+| [HU-08](HU_08) | Camilo |Se inició la historia de usuario de ver historial del usuario |Se implementa El botón "Agregar al carrito" debe estar disponible en cada producto mostrado|Se agregara que hacer clic en "Agregar al carrito", el producto se añade al carrito asignado al usuario con toda la información del producto.|
+| [HU-09](HU_09)  | David |Se inició la historia de usuario de ver productos del carrito |Se implementa El carrito debe mostrar una lista de todos los productos agregados, incluyendo: Nombre del producto, Imagen, Precio, Cantidad seleccionada |permitirle al usuario acceder al carrito desde mediante un ícono o botón persistente|
 
 #### Daily 8. Fecha: 23-04-2025 3:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-08](HU_08) | Camilo |Se implementó el método para obtener el historial del usuario asociado al carrito usando su identificador. |Verificar que el historial del usuario muestre correctamente los productos agregados previamente al carrito.  | Se dará inicio a la historia HU-02 Autenticación de usuario.|
-| [HU-09](HU_09)  | David |Se implementó el método para listar todos los productos asociados a un carrito específico.| Verificar que los productos del carrito se muestren correctamente con todos sus atributos relacionados.| Se dará inicio a la historia HU-04 Cerrar sesión.|
+| [HU-08](HU_08) | Camilo |Se implemento El botón "Agregar al carrito" debe estar disponible en cada producto mostrado |se dio la opcion para permitir agregar múltiples unidades del mismo producto| Se dará inicio a la historia HU-02 Autenticación de usuario.|
+| [HU-09](HU_09)  | David |Se implementó el método para listar todos los productos asociados a un carrito.|Notificar que si el carrito está vacío, debe mostrarse un mensaje "No hay productos" y la opción de volver a la tienda.| Se dará inicio a la historia HU-04 Cerrar sesión.|
 
 #### Daily 9. Fecha: 29-05-2025 4:00 pm
 ----------------------------------------------------------------------------------------------
