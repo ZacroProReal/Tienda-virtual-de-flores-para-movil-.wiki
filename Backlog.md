@@ -5,7 +5,7 @@
 | Código | HU | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |Horas|
 |-|-|-|-|-|-|-|-|
 | [HU-01](HU_01)  | Registro usuario | M | | X ||||
-| [HU-02](HU_02)  | Autenticación de Usuario |S | | ||||
+| [HU-02](HU_02)  | Autenticación de Usuario |S | | X ||||
 | [HU-03](HU_03)  |  Actualización de Perfil |S |  | X ||||
 | [HU-04](HU_04)  |  Cerrar sesión |S | | |||||
 | [HU-05](HU_05)  |  Eliminación de Cuenta |S | |||||
