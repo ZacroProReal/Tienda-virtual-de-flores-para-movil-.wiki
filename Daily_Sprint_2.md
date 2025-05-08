@@ -6,15 +6,15 @@
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-15](HU_15) | Camilo || Realizo la implementación de los objetos necesarios y la funcionalidad con lo campos correspondientes que se piden para agregar producto | Se realizara la conexiòn con la base de datos y la implmentaciòn de campos|
-| [HU-07](HU_07)  | David ||||
+| [HU-15](HU_15) | Camilo |Se realizo la conexión con la base de datos y la implementación de los atributos en cada campo| Realizo la implementación de los objetos necesarios y la funcionalidad con lo campos correspondientes que se piden para agregar producto | |
+| [HU-07](HU_07)  | David |Se obtuvo la información de los productos añadidos en la base de datos |Implemento la información en la clase de listar productos para organizarlos por ítems en cada campo correspondiente|  |
 
 #### Daily 11. Fecha: 02-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-15](HU_15) | Camilo |Se dio inicio a la ventana de agregar producto en el front end  | Realizo la implementación de los objetos necesarios y la funcionalidad con lo campos correspondientes que se piden para agregar producto | Se realizara la conexiòn con la base de datos y la implmentaciòn de campos|
+| [HU-15](HU_15) | Camilo |Se dio inicio a la ventana de agregar producto en el front end  | Realizo la implementación de los objetos necesarios y la funcionalidad con lo campos correspondientes que se piden para agregar producto | Se realizara la conexión con la base de datos y la implementación de campos|
 | [HU-07](HU_07)  | David | Se dio inicio a la ventada para listar productos| implementación del label y he ítems para mostrar los datos del producto |Se traerán los productos añadidos en la base de datos|
 
 #### Daily 10. Fecha: 01-05-2025 6:00 pm
