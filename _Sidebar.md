@@ -15,7 +15,7 @@
 * [Sprint 1 Backlog](Sprint_1_Backlog)
 * [Sprint 2 Backlog](Sprint_2_Backlog)
 --------------------------------
-## Dayli Scrum
+## Daily Scrum
 * [Daily Sprint 1](Daily_Sprint_1)
 * [Daily Sprint 2](Daily_Sprint_2)
 --------------------------------
