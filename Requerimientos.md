@@ -31,3 +31,5 @@
 | - | - | - | - |
 |RNF-01| Debe ser accesible desde dispositivos móviles. | @Camilo | Paula|
 |RNF-02| El sistema debe garantizar que las contraseñas sean almacenadas de forma segura mediante técnicas de cifrado. Solo usuarios autenticados pueden acceder a sus datos personales. | @David | Paula|
+|RNF-03|  | @David | Paula|
+|RNF-04| | @David | Paula|
