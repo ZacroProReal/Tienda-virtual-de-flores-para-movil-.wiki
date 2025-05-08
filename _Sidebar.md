@@ -17,4 +17,5 @@
 --------------------------------
 ## Dayli Scrum
 * [Daily Sprints](Daily_Sprints)
+* [Daily Sprint 2](Daily_Sprint_2)
 --------------------------------
