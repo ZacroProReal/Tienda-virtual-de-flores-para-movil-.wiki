@@ -29,7 +29,7 @@
 
 | Requerimiento | Descripción | Rol | Usuario funcional |
 | - | - | - | - |
-|RNF-01| Debe ser accesible desde dispositivos móviles. | @Camilo | Paula|
+|RNF-01| Debe ser accesible desde dispositivos móviles con disponibilidad en  Android  y iOS en su ultima versión o antiguas.| @Camilo | Paula|
 |RNF-02| El sistema debe garantizar que las contraseñas sean almacenadas de forma segura mediante técnicas de cifrado. Solo usuarios autenticados pueden acceder a sus datos personales. | @David | Paula|
-|RNF-03|  | @David | Paula|
-|RNF-04| | @David | Paula|
+|RNF-03| El sistema debe responder a cualquier solicitud del usuario en menos de 2 segundos, debe poder atender al menos 100 usuarios concurrentes sin degradación del servicio y el tiempo de carga de cada vista no debe superar los 3 segundos | @Camilo| Paula|
+|RNF-04| El sistema debe ser usable por un usuario sin capacitación, teniendo así una interfaz intuitiva y manejable. | @David | Paula
