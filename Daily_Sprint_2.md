@@ -1,3 +1,6 @@
+## Daily sprint 2
+⬜✅
+
 #### Daily 5. Fecha: 15-04-2025 2:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅ `_Camilo_` - Developer 
