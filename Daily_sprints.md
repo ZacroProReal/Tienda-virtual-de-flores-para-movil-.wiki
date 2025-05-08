@@ -81,3 +81,12 @@ Asistentes: ✅ `_David_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-02](HU_02) | Camilo | Añadí el método para la autenticación del usuario con el descifrado de contraseña | Realizar pruebas de funcionamiento usando los Endpoints en Talend Api Tester y verificando que funcione correctamente | Se dará inicio a la historia HU-11 Eliminar Producto del Carrito.|
+
+
+#### Daily 10. Fecha: 01-05-2025 6:00 pm
+----------------------------------------------------------------------------------------------
+Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| [HU-08](HU_08) | Camilo |Se inició la historia de usuario de ver historial del usuario |Se implementa El botón "Agregar al carrito" debe estar disponible en cada producto mostrado|Se agregara que hacer clic en "Agregar al carrito", el producto se añade al carrito asignado al usuario con toda la información del producto.|
+| [HU-09](HU_09)  | David |Se inició la historia de usuario de ver productos del carrito |Se implementa El carrito debe mostrar una lista de todos los productos agregados, incluyendo: Nombre del producto, Imagen, Precio, Cantidad seleccionada |permitirle al usuario acceder al carrito desde mediante un ícono o botón |
