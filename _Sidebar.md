@@ -15,7 +15,6 @@
 * [Sprint 1 Backlog](Sprint_1_Backlog)
 * [Sprint 2 Backlog](Sprint_2_Backlog)
 --------------------------------
-## Diseño UML de la solución
-* [Diseño UML de la solución](Diseño_UML_de_la_solución)
+## Dayli Scrum
 * [Daily Sprints](Daily_Sprints)
 --------------------------------
