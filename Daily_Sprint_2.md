@@ -23,15 +23,15 @@ Asistentes: ✅ `_David_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-02](HU_02) | Camilo | Añadí el método para la autenticación del usuario con el descifrado de contraseña | Realizar pruebas de funcionamiento usando los Endpoints en Talend Api Tester y verificando que funcione correctamente | Se dará inicio a la historia HU-11 Eliminar Producto del Carrito.|
+|[HU-02](HU_02)|David |Se verifico que los datos no estuvieran repetidos |Se habilito que al momento de que se registrasen los datos, queden guardados| Se dara inicio a la ventana de listar productos|
 
-
-#### Daily 9. Fecha: 29-05-2025 4:00 pm
+#### Daily 9. Fecha: 29-04-2025 4:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-02](HU_02) | Camilo |Se inició la historia Autenticación de usuario | Agregar las clases necesarias como LoginDto, AutenticacionServicio, AutenticacionControlador para poder iniciar las funcionalidades y Endpoints | Añadire el metodo de autenticación con la funcionalidad de descifrar la contraseña como medio de seguridad.|
-
+|[HU-01](HU_01)|David |Se inicio la ventana para registrar al usuario| Conectar los datos de digitados, con la base de datos |verificar que los datos no estén repetidos |
 
 #### Daily 8. Fecha: 23-04-2025 3:00 pm
 ----------------------------------------------------------------------------------------------
