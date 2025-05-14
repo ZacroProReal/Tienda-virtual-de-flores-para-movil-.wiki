@@ -7,14 +7,14 @@
 | [HU-01](HU_01)  | Registro usuario | M | | X ||||
 | [HU-02](HU_02)  | Autenticación de Usuario |M | | X ||||
 | [HU-03](HU_03)  |  Actualización de Perfil |S |  | X ||||
-| [HU-04](HU_04)  |  Cerrar sesión |S | | |||||
-| [HU-05](HU_05)  |  Eliminación de Cuenta |S | |||||
+| [HU-04](HU_04)  |  Cerrar sesión |S | | |X||||
+| [HU-05](HU_05)  |  Eliminación de Cuenta |S | ||X|||
 | [HU-06](HU_06)  | Buscar producto |S |X |  ||||
 | [HU-07](HU_07)  | Ver listado de productos |S |X|  ||||
 | [HU-08](HU_08) | Agregar Producto al Carrito |L || X ||  ||
 | [HU-09](HU_09)  | Ver productos del carrito |S | | X ||||
 | [HU-10](HU_10) | Modificar Cantidad de producto en el Carrito |S |  | ||||
-| [HU-11](HU_11) | Eliminar Producto del Carrito |S |  | ||||
+| [HU-11](HU_11) | Eliminar Producto del Carrito |S |  | |X|||
 | [HU-12](HU_12) | Ver historial de Usuario |S | | ||||
 | [HU-13](HU_13) | Realizar compras |M | | ||||
 | [HU-14](HU_14) | Generar factura |M | | ||||
