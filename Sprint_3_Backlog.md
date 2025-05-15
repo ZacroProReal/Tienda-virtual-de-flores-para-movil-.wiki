@@ -1,1 +1,7 @@
-a
+# Sprint 3 - Historias de usuario
+
+| Código | HU | PHU | Sprint 3 |Responsable|Estado|
+|-|-|-|-|-|-|
+| [HU-04](HU_04)  | Cerrar sesión | M | ✅|@Camilo|ok|
+| [HU-05](HU_05)  |Eliminación de Cuenta | M | ✅|@Camilo|ok|
+| [HU-11](HU_11)  |  Eliminar Producto del Carrito |S | ✅ |@David|ok|
