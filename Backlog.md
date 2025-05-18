@@ -17,7 +17,7 @@
 | [HU-11](HU_11) | Eliminar Producto del Carrito |S |  | |X|||
 | [HU-12](HU_12) | Ver historial de Usuario |S | | ||||
 | [HU-13](HU_13) | Realizar compras |M | | ||||
-| [HU-14](HU_14) | Generar factura |M | | ||||
+| [HU-14](HU_14) | Generar factura |M | | |X|||
 | [HU-15](HU_15) | Agregar Producto al Catálogo |L | X | ||||
 | [HU-16](HU_16) | Actualizar Estado de Producto |S| X | ||||
 | [HU-17](HU_17) |  Ver Historial Administrativo |M | |  || ||
