@@ -21,7 +21,7 @@
 | [HU-15](HU_15) | Agregar Producto al Catálogo |L | X | ||||
 | [HU-16](HU_16) | Actualizar Estado de Producto |S| X | ||||
 | [HU-17](HU_17) |  Ver Historial Administrativo |M | |  || ||
-| [HU-18](HU_18) |  Restaurar Cuenta usuario |S | |  |X| ||
+| [HU-18](HU_18) |  Restaurar Cuenta de usuario |S | |  |X| ||
 
 # Sprint 1 - Backlog
 
