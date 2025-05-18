@@ -20,4 +20,4 @@
 | [HU-16](HU_16) | Actualizar Estado de Producto | Como administrador, quiero cambiar el estado de los productos para controlar qué artículos están disponibles o no disponibles para la compra de los usuarios. | @David |
 | [HU-17](HU_17) |  Ver Historial Administrativo | Como administrador, quiero ver un registro de todas las acciones realizadas en la app para monitorear y auditar los procesos | @Camilo |
 | [HU-18](HU_18) |  Restaurar Cuenta de usuario |S |@Camilo|
-| [HU-19](HU_19) |  Ver Perfil |S|@David|
+| [HU-19](HU_19) |  Ver Perfil de usuario |S|@David|
