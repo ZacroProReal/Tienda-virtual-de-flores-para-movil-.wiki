@@ -22,6 +22,7 @@
 | [HU-16](HU_16) | Actualizar Estado de Producto |S| X | ||||
 | [HU-17](HU_17) |  Ver Historial Administrativo |M | |  || ||
 | [HU-18](HU_18) |  Restaurar Cuenta de usuario |S | |  |X| ||
+| [HU-19](HU_19) |  Ver Perfil |S | |  |X| ||
 
 # Sprint 1 - Backlog
 
