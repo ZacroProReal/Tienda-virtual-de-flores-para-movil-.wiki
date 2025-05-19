@@ -1,6 +1,5 @@
 ## Modelo Coneptual
 
-Descripción Detallada del Diagrama de Clases de Virtual Shop
 El diagrama de clases representa un sistema de tienda virtual Florezza 💐 con un enfoque en la gestión de usuarios, productos, carritos de compra y facturación.
 
 
