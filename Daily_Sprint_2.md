@@ -1,7 +1,7 @@
 ## Daily sprint 2
 ⬜✅
 
-#### Daily 9. Fecha: 07-05-2025 8:00 pm
+#### Daily 7. Fecha: 07-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
@@ -9,7 +9,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camil
 | [HU-05](HU_05) | Camilo |Se realizo la conexión con la base de datos y la implementación de los atributos en cada campo| Realizo la implementación de los objetos necesarios y la funcionalidad con lo campos correspondientes que se piden para agregar producto | Dare inicio a el sprint 3 y sus historias de usuario|
 | [HU-11](HU_11)  | David |Se obtuvo la información de los productos añadidos en la base de datos |Implemento la información en la clase de listar productos para organizarlos por ítems en cada campo correspondiente| Iniciare con las implementaciones para eliminar usuario |
 
-#### Daily 8. Fecha: 05-05-2025 8:00 pm
+#### Daily 6. Fecha: 05-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
@@ -17,7 +17,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camil
 | [HU-15](HU_15) | Camilo |Se realizo la conexión con la base de datos y la implementación de los atributos en cada campo| Realizo la implementación de los objetos necesarios y la funcionalidad con lo campos correspondientes que se piden para agregar producto |Se dará inicio a la historia HU-04 eliminacion de cuenta.|
 | [HU-07](HU_07)  | David |Se obtuvo la información de los productos añadidos en la base de datos |Implemento la información en la clase de listar productos para organizarlos por ítems en cada campo correspondiente|Se dará inicio a la historia HU-11 Eliminar Producto del Carrito.  |
 
-#### Daily 7. Fecha: 02-05-2025 8:00 pm
+#### Daily 5. Fecha: 02-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
@@ -25,7 +25,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camil
 | [HU-15](HU_15) | Camilo |Se dio inicio a la ventana de agregar producto en el front end  | Realizo la implementación de los objetos necesarios y la funcionalidad con lo campos correspondientes que se piden para agregar producto | Se realizara la conexión con la base de datos y la implementación de campos|
 | [HU-07](HU_07)  | David | Se dio inicio a la ventada para listar productos| implementación del label y he ítems para mostrar los datos del producto |Se traerán los productos añadidos en la base de datos|
 
-#### Daily 6. Fecha: 01-05-2025 6:00 pm
+#### Daily 4. Fecha: 01-05-2025 6:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
@@ -33,7 +33,7 @@ Asistentes: ✅ `_David_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo
 | [HU-02](HU_02) | Camilo | Añadí el método para la autenticación del usuario con el descifrado de contraseña | Realizar pruebas de funcionamiento usando los Endpoints en Talend Api Tester y verificando que funcione correctamente | Se dará inicio a la historia HU-11 Eliminar Producto del Carrito.|
 |[HU-02](HU_02)|David |Se verifico que los datos no estuvieran repetidos |Se habilito que al momento de que se registrasen los datos, queden guardados| Se dara inicio a la ventana de listar productos|
 
-#### Daily 5. Fecha: 29-04-2025 4:00 pm
+#### Daily 3. Fecha: 29-04-2025 4:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
@@ -41,7 +41,7 @@ Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David
 | [HU-02](HU_02) | Camilo |Se inició la historia Autenticación de usuario | Agregar las clases necesarias como LoginDto, AutenticacionServicio, AutenticacionControlador para poder iniciar las funcionalidades y Endpoints | Añadire el metodo de autenticación con la funcionalidad de descifrar la contraseña como medio de seguridad.|
 |[HU-01](HU_01)|David |Se inicio la ventana para registrar al usuario| Conectar los datos de digitados, con la base de datos |verificar que los datos no estén repetidos |
 
-#### Daily 4. Fecha: 23-04-2025 3:00 pm
+#### Daily 2. Fecha: 23-04-2025 3:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
@@ -50,7 +50,7 @@ Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David
 | [HU-09](HU_09)  | David |Se implementó el método para listar todos los productos asociados a un carrito.|Notificar que si el carrito está vacío, debe mostrarse un mensaje "No hay productos" | Se dará inicio a la historia HU-04 Cerrar sesión.|
 
 
-#### Daily 3. Fecha: 18-04-2025 9:00 pm
+#### Daily 1. Fecha: 18-04-2025 9:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
