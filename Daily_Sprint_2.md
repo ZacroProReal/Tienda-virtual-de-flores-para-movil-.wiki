@@ -1,7 +1,7 @@
 ## Daily sprint 2
 ⬜✅
 
-#### Daily 9. Fecha: 09-05-2025 8:00 pm
+#### Daily 9. Fecha: 07-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
