@@ -6,8 +6,8 @@
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-05](HU_05) | Camilo |Se realizo la conexión con la base de datos y la implementación de los atributos en cada campo| Realizo la implementación de los objetos necesarios y la funcionalidad con lo campos correspondientes que se piden para agregar producto | |
-| [HU-11](HU_11)  | David |Se obtuvo la información de los productos añadidos en la base de datos |Implemento la información en la clase de listar productos para organizarlos por ítems en cada campo correspondiente|  |
+| [HU-05](HU_05) | Camilo |Se realizo la conexión con la base de datos y la implementación de los atributos en cada campo| Realizo la implementación de los objetos necesarios y la funcionalidad con lo campos correspondientes que se piden para agregar producto | Dare inicio a el sprint 3 y sus historias de usuario|
+| [HU-11](HU_11)  | David |Se obtuvo la información de los productos añadidos en la base de datos |Implemento la información en la clase de listar productos para organizarlos por ítems en cada campo correspondiente| Iniciare con las implementaciones para eliminar usuario |
 
 #### Daily 8. Fecha: 05-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
