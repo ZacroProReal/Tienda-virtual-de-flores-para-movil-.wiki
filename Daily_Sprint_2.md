@@ -1,12 +1,5 @@
 ## Daily sprint 2
 ⬜✅
-#### Daily 10. Fecha: 14-05-2025 8:00 pm
-----------------------------------------------------------------------------------------------
-Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
-| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
-| -| -| -| -|-|
-| [HU-05](HU_05) | Camilo |Se inicio proceso de inicio del desarrollo de la ventana Eliminación de cuenta | Se da la opción de eliminar la cuenta | Se le muestra al usuario un boton que su cuenta a sido eliminada |
-| [HU-11](HU_11)  | David |Se inicio proceso de inicio del desarrollo de la ventana Eliminar Producto del Carrito |Implemento la opcion de eliminar o quitar productos del carrito| Se se borrara el producto seleccionado del carrito del consumidor|
 
 #### Daily 9. Fecha: 09-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
