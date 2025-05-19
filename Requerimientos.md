@@ -24,7 +24,7 @@ RF-10 | Modificar cantidad en el carrito | Los usuarios pueden ajustar la cantid
 |RF-18 | Restaurar cuenta | El sistema debe permitir a los usuarios que hayan desactivado su cuenta solicitar la restauración. Si se valida su identidad correctamente, el sistema reactiva la cuenta con sus datos anteriores. | @Camilo | Paula | 
 |RF-19| Ver perfil | El sistema permite a los usuarios autenticados ver una vista previa de sus datos personales registrados. | @David | Paula | 
 
-##Requerimientos No funcionales
+## Requerimientos No funcionales
 Código | Requerimiento | Descripción | Rol | Usuario funcional
 |- | - | - | -| -|
 |RNF-01 | Compatibilidad móvil | Debe ser accesible desde dispositivos Android e iOS, en versiones recientes y anteriores. | @Camilo | Paula|
