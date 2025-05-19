@@ -1,5 +1,20 @@
 ## Daily sprint 1
 ⬜✅
+#### Daily 6. Fecha: 17-04-2025 11:00 am
+----------------------------------------------------------------------------------------------
+Asistentes: ✅ `_Camilo_` - Scrum Master- ⬜ `__` - Product Owner - ✅`_David_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| [HU-01](HU_01) | Camilo | Se implmento la funcionalidad GET en el controlador para realizar las pruebas de registro del usuario en Api Tester | Verificar que los datos implementados en la base de datos registrados se realicen correctamente, tanto como la implementación de su carrito con relación uno a uno  entre usuario y carrito | Se dará inicio a la historia HU-08 Agregar producto al carrito|
+| [HU-03](HU_03)  | David | Se implemento el PUT en el controlador para actualizar la tabla de usuarios y el id correspondiente que se desea modificar| Verificare que los datos se actualizaran correctamente en la base de datos | Se dará inicio a la historia HU-09 Ver productos del carrito|
+
+#### Daily 5. Fecha: 15-04-2025 2:00 pm
+----------------------------------------------------------------------------------------------
+Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅ `_Camilo_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| [HU-01](HU_01) | Camilo | Se inicio la lógica y los atributos en relación a el registro de usuario y su rol respectivo (administrador o cliente) | implemento la logica de registro en la base de datos añadiéndole a cada usuario un carrito de compra para almacenar sus productos| Daré inicio a las pruebas para verificar que su funcionalidad sea correcta |
+| [HU-03](HU_03)  | David |Iniciare la implementación de la lógica que permita Actualizar el perfil de usuario | Añado el método correspondiente a actualizar en usuario servicios definiendo los campos que serán modificables por el usuario| realizare las pruebas en las cuales pueda realizar la modificación correcta del usuario |
 
 #### Daily 4. Fecha: 11-04-2025 11:00 am
 ----------------------------------------------------------------------------------------------
