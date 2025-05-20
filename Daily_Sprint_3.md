@@ -1,5 +1,13 @@
 ## Daily sprint 3
 ⬜✅
+
+#### Daily 3. Fecha: 16-05-2025 8:00 pm
+----------------------------------------------------------------------------------------------
+Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
+| HU | Desarrollador | Que hice | Que hago | Que voy hacer |
+| -| -| -| -|-|
+| [HU-04](HU_04) | Camilo |Se inicio de la historia de usuatio cerrar sesion | Se da la opcion de salir de la cuenta | Se le muestra al usuario un boton que su sesion ha sido cerrada|
+| [HU-14](HU_14)  | David |Se inicio proceso de inicio de facturacion de los productos |Implemento el boton que muestra la cantida y el costo de los productrs| se rellenaran los campos de los datos de los pedidos en base a los datos del usuario previamente registrado|
 #### Daily 2. Fecha: 14-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
