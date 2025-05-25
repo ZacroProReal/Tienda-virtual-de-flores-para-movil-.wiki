@@ -1,13 +1,13 @@
 ## Daily sprint 3
 ⬜✅
-#### Daily 6. Fecha: 16-05-2025 8:00 pm
+#### Daily 6. Fecha: 21-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-18](HU_18) | Camilo |Se creó la funcionalidad para restaurar cuentas marcadas como inactivas.| Se realiza prueba restaurando una cuenta eliminada.|Se agregará validación para restaurar solo si el correo sigue registrado.|
 | [HU-19](HU_19)  | David |Se integró la pantalla de perfil con la sesión activa del usuario. |Implemento el boton que muestra la cantidad y el costo de los productos.|Se agregará un botón de "editar perfil" y que todos los datos queden almacenados en la base de datos. |
-#### Daily 45. Fecha: 14-05-2025 8:00 pm
+#### Daily 45. Fecha: 16-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
