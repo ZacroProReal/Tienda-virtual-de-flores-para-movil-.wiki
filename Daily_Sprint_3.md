@@ -7,14 +7,14 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camil
 | -| -| -| -|-|
 | [HU-18](HU_18) | Camilo |Se creó la funcionalidad para restaurar cuentas marcadas como inactivas.| Se realiza prueba restaurando una cuenta eliminada.|Se agregará validación para restaurar solo si el correo sigue registrado.|
 | [HU-19](HU_19)  | David |Se integró la pantalla de perfil con la sesión activa del usuario. |Implemento el boton que muestra la cantidad y el costo de los productos.|Se agregará un botón de "editar perfil" y que todos los datos queden almacenados en la base de datos. |
-#### Daily 45. Fecha: 16-05-2025 8:00 pm
+#### Daily 45. Fecha: 14-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-18](HU_18) | Camilo |Se conectó un botón en el login para activar cuentas inactivas.| Se valida que el usuario restaurado recupere sus datos correctamente.|Se incluirá mensaje al usuario indicando que su cuenta fue restaurada.|
 | [HU-19](HU_19)  | David |Se integró la pantalla de perfil con la sesión activa del usuario.|Se prueba la visibilidad de datos después de iniciar sesión.|Se revisará diseño que corresponde a la imagen .|
-#### Daily 4. Fecha: 16-05-2025 8:00 pm
+#### Daily 4. Fecha: 14-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
@@ -22,14 +22,14 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camil
 | [HU-05](HU_05) | Camilo |Se agregó la opción para eliminar cuenta desde el perfil del usuario.|Se realiza prueba de eliminación lógica en la base de datos.|Se integrará un mensaje de confirmación antes de eliminar cuenta.|
 | [HU-14](HU_14)  | David |Se implementó el controlador que arma la factura al confirmar compra.|Se prueba la lógica de cálculo de totales con diferentes escenarios.|Se añadirá identificación de factura con número único.|
 
-#### Daily 3. Fecha: 16-05-2025 8:00 pm
+#### Daily 3. Fecha: 09-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-05](HU_05) | Camilo |Se creó el endpoint en el backend para manejar la eliminación.|Se verifica que el usuario eliminado no pueda iniciar sesión.|	Se actualizará el estado del usuario a "inactivo" en futuras consultas.|
 | [HU-14](HU_14)  | David |Se generó el modelo de factura con productos, subtotal, impuestos, total.|Se conectan los datos de carrito y usuario para poblar la factura.|Se evaluará cómo presentar la factura de forma visual o exportable (PDF).|
-#### Daily 2. Fecha: 14-05-2025 8:00 pm
+#### Daily 2. Fecha: 09-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
@@ -37,7 +37,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camil
 | [HU-04](HU_04) | Camilo |Se implementó el método para cerrar sesión eliminando el token.|Se prueba que el botón de cerrar sesión funcione correctamente.|Se revisarán posibles errores de sesión en la funcionalidad de inicio y cierre de sesion.|
 | [HU-11](HU_11)  | David |Se conectó el botón eliminar al backend y base de datos.| Se valida que al eliminar se mantenga la consistencia del carrito.| 	Se mejorará la interfaz para mostrar mensajes de confirmación.|
 
-#### Daily 1. Fecha: 09-05-2025 8:00 pm
+#### Daily 1. Fecha: 07-05-2025 8:00 pm
 ----------------------------------------------------------------------------------------------
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
