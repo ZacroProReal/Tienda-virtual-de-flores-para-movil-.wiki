@@ -34,7 +34,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camil
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-04](HU_04) | Camilo |Se implementó el método para cerrar sesión eliminando el token.|Se prueba que el botón de cerrar sesión funcione correctamente.|Se revisarán posibles errores de sesión en distintas partes de la app.|
+| [HU-04](HU_04) | Camilo |Se implementó el método para cerrar sesión eliminando el token.|Se prueba que el botón de cerrar sesión funcione correctamente.|Se revisarán posibles errores de sesión en la funcionalidad de inicio y cierre de sesion.|
 | [HU-11](HU_11)  | David |Se conectó el botón eliminar al backend y base de datos.| Se valida que al eliminar se mantenga la consistencia del carrito.| 	Se mejorará la interfaz para mostrar mensajes de confirmación.|
 
 #### Daily 1. Fecha: 09-05-2025 8:00 pm
@@ -42,5 +42,5 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camil
 Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camilo_` - Developer 
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
-| [HU-04](HU_04) | Camilo |Se validó que tras cerrar sesión no se pueda acceder sin login.|Se verifica que el token no quede almacenado en memoria o caché.|Se documentará esta funcionalidad en el manual del usuario.|
+| [HU-04](HU_04) | Camilo |Se validó que tras cerrar sesión no se pueda acceder sin login.|Se verifica que el token no quede almacenado en memoria o caché.|Se notificara al usuario que si sesion a sido cerrada.|
 | [HU-11](HU_11)  | David |Se desarrolló la opción de eliminar productos individualmente.|Se verifica que el producto se elimine visualmente del carrito.|Se iniciará con pruebas de actualización automática del total en el carrito.|
