@@ -28,7 +28,7 @@ Asistentes: ✅ `_David_ ` - Scrum Master- ⬜ `__` - Product Owner - ✅`_Camil
 | HU | Desarrollador | Que hice | Que hago | Que voy hacer |
 | -| -| -| -|-|
 | [HU-05](HU_05) | Camilo |Se aplicó estilo con Card y ListTile para separar productos.| Se agregó el botón "Generar Factura" al finalizar compra.| Se integrará la fecha y hora actual al formato visual de la factura.|
-| [HU-14](HU_14)  | David |Se añadió una advertencia clara sobre la eliminación permanente.| Se hacen pruebas de que la sesión se cierre si la cuenta fue borrada. Se deshabilitará el botón si no hay sesión activa.|                             
+| [HU-14](HU_14)  | David |Se añadió una advertencia clara sobre la eliminación permanente.| Se hacen pruebas de que la sesión se cierre si la cuenta fue borrada.|  Se deshabilitará el botón si no hay sesión activa.|                             
 
 
 #### Daily 5. Fecha: 14-05-2025 8:00 pm
